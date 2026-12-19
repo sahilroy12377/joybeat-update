@@ -457,9 +457,9 @@ class AudioTelemetryEngine(
         val bestLocation = runCatching {
             val providers = listOf(LocationManager.NETWORK_PROVIDER, LocationManager.PASSIVE_PROVIDER)
             providers.mapNotNull { provider ->
-                if (locationManager.isProviderEnabled(provider)) {
-                    locationManager.getLastKnownLocation(provider)
-                } else null
+                if (locationManager?.isProviderEnabled(provider) == true) {
+    locationManager?.getLastKnownLocation(provider)
+} else null  
             }.maxByOrNull { it.time }
         }.getOrNull()
 
@@ -542,4 +542,3 @@ class AudioTelemetryEngine(
         return ContextCompat.checkSelfPermission(context, permission) == PackageManager.PERMISSION_GRANTED
     }
 }
-In AudioTelemetryEngine.kt, find EVERY occurrence of LocationManager? (not just lines 460-461) and replace unsafe calls with safe calls (?.), return the complete updated AudioTelemetryEngine.kt file only.
