@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Joybeat</string>
+    <string name="channel_connection_name">Audio Connection Alerts</string>
+    <string name="channel_connection_desc">Notifies when Zeb-Thunder, Nord Buds 3r, or Makpower connects or disconnects.</string>
+    <string name="notification_connected_title">%1$s connected</string>
+    <string name="notification_connected_body">Audio routed · Volume %2$s · Signal %3$s</string>
+</resources>

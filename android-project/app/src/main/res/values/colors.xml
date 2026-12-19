@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="joybeat_bg">#0D1117</color>
+    <color name="joybeat_surface">#161C24</color>
+    <color name="joybeat_accent">#2EC4B6</color>
+    <color name="joybeat_amber">#F59E0B</color>
+    <color name="joybeat_cyan">#38BDF8</color>
+    <color name="joybeat_launcher_bg">#0F172A</color>
+</resources>

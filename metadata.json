@@ -1,0 +1,6 @@
+{
+  "name": "Joybeat",
+  "description": "Native Android Jetpack Compose companion app and interactive preview for Zebronics Zeb-Thunder, OnePlus Nord Buds 3r, and Makpower wired earphones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

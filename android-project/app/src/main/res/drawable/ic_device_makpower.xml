@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Custom-crafted vector wired-earphone + braided cable + inline remote + 3.5mm TRRS plug for Makpower -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Soft ambient disc behind earphones -->
+    <path
+        android:pathData="M80,18 A62,62 0 1,1 79.99,18 Z"
+        android:fillColor="#13222B"
+        android:fillAlpha="0.55" />
+
+    <!-- Left cable branch -->
+    <path
+        android:pathData="M48,54 C46,74 52,92 78,100"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round" />
+
+    <!-- Right cable branch -->
+    <path
+        android:pathData="M112,54 C114,74 108,92 82,100"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round" />
+
+    <!-- Main braided lower cable curving gracefully to 3.5mm jack -->
+    <path
+        android:pathData="M80,104 C80,118 68,128 84,136 C96,142 110,136 112,126"
+        android:strokeColor="#2EC4B6"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round" />
+
+    <!-- Subtle cable highlight -->
+    <path
+        android:pathData="M80,104 C80,118 68,128 84,136 C96,142 110,136 112,126"
+        android:strokeColor="#A5F3FC"
+        android:strokeWidth="1.0"
+        android:strokeAlpha="0.65"
+        android:strokeLineCap="round" />
+
+    <!-- Inline mic & control remote on right cable -->
+    <path
+        android:pathData="M107,67 L115,69 C117,69.5 118,71.5 117.5,73.5 L114.5,85.5 C114,87.5 112,88.5 110,88 L102,86 C100,85.5 99,83.5 99.5,81.5 L102.5,69.5 C103,67.5 105,66.5 107,67 Z"
+        android:fillColor="#1E293B"
+        android:strokeColor="#64748B"
+        android:strokeWidth="1.5" />
+    <!-- Remote button dot -->
+    <path
+        android:pathData="M108.5,75.5 A1.6,1.6 0 1,1 108.49,75.5 Z"
+        android:fillColor="#38BDF8" />
+    <path
+        android:pathData="M107.2,81.2 A1.3,1.3 0 1,1 107.19,81.2 Z"
+        android:fillColor="#94A3B8" />
+
+    <!-- Y-Splitter metallic collar -->
+    <path
+        android:pathData="M73,96 L87,96 L84.5,107 C84,109 82.2,110 80,110 C77.8,110 76,109 75.5,107 Z"
+        android:fillColor="#CBD5E1"
+        android:strokeColor="#475569"
+        android:strokeWidth="1.4" />
+    <path
+        android:pathData="M76,99.5 L84,99.5"
+        android:strokeColor="#2EC4B6"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- 3.5mm TRRS metallic barrel -->
+    <path
+        android:pathData="M107,118 L117,118 L117,128 C117,130 115.5,131 112,131 C108.5,131 107,130 107,128 Z"
+        android:fillColor="#94A3B8"
+        android:strokeColor="#334155"
+        android:strokeWidth="1.3" />
+    <!-- Gold-plated 3.5mm TRRS pin -->
+    <path
+        android:pathData="M110.2,102 L113.8,102 L113.8,118 L110.2,118 Z"
+        android:fillColor="#FBBF24" />
+    <path
+        android:pathData="M110.2,106.5 L113.8,106.5 M110.2,110.5 L113.8,110.5 M110.2,114.2 L113.8,114.2"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.2" />
+    <!-- Tip cone -->
+    <path
+        android:pathData="M110.2,102 L112,97.5 L113.8,102 Z"
+        android:fillColor="#F59E0B" />
+
+    <!-- LEFT Earphone: metallic stem + strain relief -->
+    <path
+        android:pathData="M45,48 L51,48 L51,60 L45,60 Z"
+        android:fillColor="#334155" />
+    <!-- Left outer housing -->
+    <path
+        android:pathData="M36,36 C36,27 44,23 53,27 L60,31 C65,34 66,42 61,47 L53,51 C44,54 36,48 36,36 Z"
+        android:fillColor="#E2E8F0"
+        android:strokeColor="#64748B"
+        android:strokeWidth="1.4" />
+    <!-- Left metallic trim ring -->
+    <path
+        android:pathData="M39,36.5 C39,30.5 44,28 49.5,30.5 C53,32.2 53,41.8 49.5,43.5 C44,46 39,42.5 39,36.5 Z"
+        android:fillColor="#1E293B" />
+    <path
+        android:pathData="M42.5,37 A3,3 0 1,1 42.49,37 Z"
+        android:fillColor="#2EC4B6" />
+    <!-- Left silicone eartip -->
+    <path
+        android:pathData="M58,31 C63,28 69,30 70.5,35.5 C71.5,40.5 67.5,45.5 62.5,45 C60.5,44.8 59.5,43 59,41.5 C58,38 57.5,34 58,31 Z"
+        android:fillColor="#38BDF8"
+        android:fillAlpha="0.88"
+        android:strokeColor="#0284C7"
+        android:strokeWidth="1.2" />
+
+    <!-- RIGHT Earphone: metallic stem + strain relief -->
+    <path
+        android:pathData="M109,48 L115,48 L115,60 L109,60 Z"
+        android:fillColor="#334155" />
+    <!-- Right outer housing -->
+    <path
+        android:pathData="M124,36 C124,27 116,23 107,27 L100,31 C95,34 94,42 99,47 L107,51 C116,54 124,48 124,36 Z"
+        android:fillColor="#E2E8F0"
+        android:strokeColor="#64748B"
+        android:strokeWidth="1.4" />
+    <!-- Right metallic trim ring -->
+    <path
+        android:pathData="M121,36.5 C121,30.5 116,28 110.5,30.5 C107,32.2 107,41.8 110.5,43.5 C116,46 121,42.5 121,36.5 Z"
+        android:fillColor="#1E293B" />
+    <path
+        android:pathData="M117.5,37 A3,3 0 1,1 117.49,37 Z"
+        android:fillColor="#2EC4B6" />
+    <!-- Right silicone eartip -->
+    <path
+        android:pathData="M102,31 C97,28 91,30 89.5,35.5 C88.5,40.5 92.5,45.5 97.5,45 C99.5,44.8 100.5,43 101,41.5 C102,38 102.5,34 102,31 Z"
+        android:fillColor="#38BDF8"
+        android:fillAlpha="0.88"
+        android:strokeColor="#0284C7"
+        android:strokeWidth="1.2" />
+</vector>

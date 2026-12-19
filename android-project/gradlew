@@ -1,0 +1,39 @@
+#!/bin/sh
+#
+# Gradle start up script for POSIX generated for Joybeat (Gradle 8.9+)
+#
+set -eu
+
+APP_HOME="$(cd "$(dirname "$0")" && pwd -P)"
+CLASSPATH="$APP_HOME/gradle/wrapper/gradle-wrapper.jar"
+
+# Determine the Java command to use to start the JVM.
+if [ -n "${JAVA_HOME:-}" ] ; then
+    if [ -x "$JAVA_HOME/jre/sh/java" ] ; then
+        JAVACMD="$JAVA_HOME/jre/sh/java"
+    else
+        JAVACMD="$JAVA_HOME/bin/java"
+    fi
+else
+    JAVACMD="java"
+fi
+
+if ! command -v "$JAVACMD" >/dev/null 2>&1 ; then
+    echo "ERROR: JAVA_HOME is not set and no 'java' command could be found in your PATH." >&2
+    exit 1
+fi
+
+if [ ! -f "$CLASSPATH" ] ; then
+    if command -v gradle >/dev/null 2>&1 ; then
+        exec gradle "$@"
+    fi
+    echo "ERROR: gradle-wrapper.jar is missing at $CLASSPATH." >&2
+    echo "Run 'gradle wrapper --gradle-version 8.9' or use the included GitHub Actions workflow." >&2
+    exit 1
+fi
+
+exec "$JAVACMD" \
+    -Dorg.gradle.appname=gradlew \
+    -classpath "$CLASSPATH" \
+    org.gradle.wrapper.GradleWrapperMain \
+    "$@"

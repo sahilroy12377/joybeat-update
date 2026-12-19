@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Open lid -->
+    <path
+        android:pathData="M22,52 C22,30 34,24 60,24 C86,24 98,30 98,52 Z"
+        android:fillColor="#E2E8F0"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.5" />
+    <!-- Buds peeking out -->
+    <path
+        android:pathData="M33,48 C33,39 41,37 47,41 L51,48 Z"
+        android:fillColor="#F8FAFC" />
+    <path
+        android:pathData="M87,48 C87,39 79,37 73,41 L69,48 Z"
+        android:fillColor="#F8FAFC" />
+    <!-- Lower pebble case -->
+    <path
+        android:pathData="M20,52 L100,52 C100,80 86,98 60,98 C34,98 20,80 20,52 Z"
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.5" />
+    <path
+        android:pathData="M60,72 A2.4,2.4 0 1,1 59.99,72 Z"
+        android:fillColor="#22C55E" />
+</vector>
