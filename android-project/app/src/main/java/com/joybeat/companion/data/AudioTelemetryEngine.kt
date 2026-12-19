@@ -542,3 +542,4 @@ class AudioTelemetryEngine(
         return ContextCompat.checkSelfPermission(context, permission) == PackageManager.PERMISSION_GRANTED
     }
 }
+In AudioTelemetryEngine.kt, find EVERY occurrence of LocationManager? (not just lines 460-461) and replace unsafe calls with safe calls (?.), return the complete updated AudioTelemetryEngine.kt file only.
